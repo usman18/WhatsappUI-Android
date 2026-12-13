@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<android.support.design.widget.CoordinatorLayout android:layout_width="match_parent"
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent"
         android:layout_height="match_parent"
         xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:app="http://schemas.android.com/apk/res-auto">
@@ -11,7 +11,7 @@
                 xmlns:android="http://schemas.android.com/apk/res/android">
                 
                 
-                <android.support.v7.widget.Toolbar
+                <androidx.appcompat.widget.Toolbar
                         android:id="@+id/toolbar"
                         android:layout_width="match_parent"
                         android:layout_height="56dp"
@@ -25,7 +25,7 @@
                         />
                 
                 
-                <android.support.design.widget.TabLayout
+                <com.google.android.material.tabs.TabLayout
                         android:id="@+id/tablayout"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
@@ -36,40 +36,40 @@
                         app:tabTextColor="?attr/tabUnselectedColor"
                         >
                         
-                        <android.support.design.widget.TabItem
+                        <com.google.android.material.tabs.TabItem
                                 android:id="@+id/CameraTab"
                                 android:layout_width="100dp"
                                 android:layout_height="100dp"
                                 android:icon="@drawable/ic_action_camera_unselected"
                                 />
                         
-                        <android.support.design.widget.TabItem
+                        <com.google.android.material.tabs.TabItem
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/chats"
                                 />
                         
-                        <android.support.design.widget.TabItem
+                        <com.google.android.material.tabs.TabItem
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/status" />
                         
-                        <android.support.design.widget.TabItem
+                        <com.google.android.material.tabs.TabItem
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="@string/calls" />
                 
                 
-                </android.support.design.widget.TabLayout>
+                </com.google.android.material.tabs.TabLayout>
                 
-                <android.support.v4.view.ViewPager
+                <androidx.viewpager.widget.ViewPager
                         android:id="@+id/viewpager"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"/>
                 
         </LinearLayout>
         
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
                 android:id="@+id/miniFab"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -82,7 +82,7 @@
                 />
         
         
-        <android.support.design.widget.FloatingActionButton
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
                 android:id="@+id/mainFab"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -91,4 +91,4 @@
                 android:src="@drawable/ic_message"
                 />
         
-</android.support.design.widget.CoordinatorLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

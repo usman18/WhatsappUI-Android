@@ -2,12 +2,12 @@ package com.uk.whatsappui.Activities;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.support.design.widget.FloatingActionButton;
-import android.support.design.widget.TabLayout;
-import android.support.v4.view.ViewPager;
-import android.support.v7.app.AppCompatActivity;
-import android.support.v7.app.AppCompatDelegate;
-import android.support.v7.widget.Toolbar;
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
+import com.google.android.material.tabs.TabLayout;
+import androidx.viewpager.widget.ViewPager;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.appcompat.widget.Toolbar;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
@@ -74,7 +74,7 @@ public class MainActivity extends AppCompatActivity {
 		viewPager.addOnPageChangeListener(new TabLayout.TabLayoutOnPageChangeListener(tabLayout));
 		viewPager.setCurrentItem(1);            //Default selection is chats screen
 		
-		tabLayout.addOnTabSelectedListener(new TabLayout.BaseOnTabSelectedListener() {
+		tabLayout.addOnTabSelectedListener(new TabLayout.OnTabSelectedListener() {
 			@Override
 			public void onTabSelected(TabLayout.Tab tab) {
 				
@@ -149,12 +149,8 @@ public class MainActivity extends AppCompatActivity {
 	@Override
 	public boolean onOptionsItemSelected(MenuItem item) {
 		
-		switch (item.getItemId()) {
-			case R.id.imgDarkMode:
-				toggleTheme();
-				break;
-			
-			
+		if (item.getItemId() == R.id.imgDarkMode) {
+			toggleTheme();
 		}
 		return super.onOptionsItemSelected(item);
 	}
